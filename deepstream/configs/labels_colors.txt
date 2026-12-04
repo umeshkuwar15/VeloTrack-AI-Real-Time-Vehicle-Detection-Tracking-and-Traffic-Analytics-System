@@ -1,0 +1,8 @@
+black
+white
+gray
+red
+blue
+green
+yellow
+orange

@@ -1,0 +1,35 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+backend/*.pt
+backend/*.jpg
+
+# Node / React
+node_modules/
+dist/
+build/
+.env
+
+# MediaMTX binary (downloadable release)
+mediamtx/mediamtx.exe
+mediamtx/*.log
+
+# Runtime uploads & models
+backend/uploads/
+models/*.pt
+models/*.onnx
+
+# Local PostgreSQL data dir (optional project instance)
+pgdata/
+
+# MediaMTX auto-generated TLS files
+auto.crt
+auto.key

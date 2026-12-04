@@ -1,0 +1,12 @@
+[property]
+enable=1
+config-width=1920
+config-height=1080
+
+[line-crossing-stream-0]
+enable=1
+line-crossing-Color=1;0;1;1
+line-crossing-IN=800;200;800;880;400;540;1200;540
+class-id=-1
+extended=0
+mode=loose

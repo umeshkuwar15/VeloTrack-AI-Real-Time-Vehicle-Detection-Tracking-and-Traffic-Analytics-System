@@ -1,0 +1,8 @@
+%YAML:1.0
+NvDCF:
+  maxTargetsPerStream: 150
+  filterLr: 0.075
+  filterChannelLr: 0.075
+  minDetectorConfidence: 0.3
+  minTrackerConfidence: 0.2
+  useUniqueID: 1
